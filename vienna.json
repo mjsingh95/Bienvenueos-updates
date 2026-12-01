@@ -1,5 +1,11 @@
 {
  "app": "BienvenueOS",
  "what": "Licence and update files for BienvenueOS. Each one is signed with the seller's key and locked to one computer.",
- "at": "2026-12-01T08:37:35.271Z"
+ "at": "2026-12-01T08:46:53.421Z",
+ "ci": {
+  "f": "vienna-ci-1",
+  "iv": "ufP6hFcHKdaWtDZe",
+  "tag": "udR12hwE+mIo4JVWq9ztFA==",
+  "d": "h5UachTeVuo9Fk0SkQj6bBrio10GgAWf2+Ve8bD1U2R2jQaIAjNq9Jw1PTcRrhppW1v2VctJzUPkEYLTMJHd1LpHJi80uAiUMAvfDbBOijugtF2tkBSSukXP/znJJV9YKMASvXQBAPK7jFSbxxps28Wq/R9jTYwO6N9x0n7ODGNiSUJb/AsCv+56Ia1BGE3KIPFcHBMQ3AzvmsZ2zqhGSExVRUEKNZq9F/VgEnW+67/Ecq2sk+zGUafkT6/U4olgpQgRjvtMfRywwz2ZQ0zs8uJAmKB56KL4bSDFQ/6/GEwECyorVcOHHQR9NO7Sq68pxxfXQbEljiBGOkNqCBnu79j7h3Ezbjawhil1itinAhwNmBT5V/umdka8SwWC7YDyKHbbGXhpZRm3u8dW8t+M1dXEwY+g6YPlugep0XOugCQwgnpI8U+B2/+GQSwNIJBsNWtLwjW9lgI6RdjXhB+J"
+ }
 }
